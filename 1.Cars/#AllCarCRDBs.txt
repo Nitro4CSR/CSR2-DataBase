@@ -294,6 +294,7 @@ Chevrolet_CamaroZL1Crew_2017
 Chevrolet_CamaroZL1NASCAR_2022
 Chevrolet_CapriceDonk_1971
 Chevrolet_CorvetteC1LPClassic_1958
+Chevrolet_CorvetteC2StingrayLPClassic_1965
 Chevrolet_CorvetteC4ZR1_1994
 Chevrolet_CorvetteC6ZR1_2012
 Chevrolet_CorvetteC7REditionRewardRecycled_2015
@@ -400,6 +401,7 @@ Dodge_ChargerRTF1_1970
 Dodge_ChargerRTF4_1970
 Dodge_ChargerRTF8_1970
 Dodge_ChargerRTF9_1966
+Dodge_ChargerRTLP_1969
 Dodge_ChargerRedeyeSplatter_2023
 Dodge_ChargerSixpackRewardRecycled_2025
 Dodge_ChargerSixpackReward_2025
@@ -999,6 +1001,7 @@ Nissan_PandeMGTRR33RewardRecycled_1995
 Nissan_PandeMGTRR33Reward_1995
 Nissan_ProtoZ_2020
 Nissan_R390GT1_1997
+Nissan_SKYLINE2000GTRLPClassic_1972
 Nissan_SilviaS14F1_1997
 Nissan_SilviaS15CrewRecycled_1999
 Nissan_SilviaS15Crew_1999

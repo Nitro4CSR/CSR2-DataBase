@@ -23548,5 +23548,110 @@
       "esut": "TRANSMISSION",
       "esdb": "Toyota_GRYarisTNR_2021"
     },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Dodge_ChargerRTLP_1969"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
+    },
     3
   ]

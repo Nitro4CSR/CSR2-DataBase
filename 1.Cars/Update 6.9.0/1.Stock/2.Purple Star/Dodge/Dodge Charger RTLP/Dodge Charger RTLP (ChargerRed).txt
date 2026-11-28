@@ -1,0 +1,129 @@
+{
+      "unid": 8005,
+      "crdb": "Dodge_ChargerRTLP_1969",
+      "grsp": [
+        2.74,
+        1.57,
+        1,
+        0.667
+      ],
+      "fidr": 3.33,
+      "apiid": 255,
+      "oriid": 255,
+      "aplid": 1457,
+      "orlid": 1457,
+      "aplzsid": 15,
+      "orlzsid": 15,
+      "apcn": [
+        "Dodge_ChargerRTLP_1969_Wheel1A_3D"
+      ],
+      "opcn": "Dodge_ChargerRTLP_1969_Wheel1A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 3,
+      "cppi": 603,
+      "ttqm": 10.112,
+      "tthm": 16.046,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2894,
+      "inid": 255,
+      "caid": 0,
+      "lzsid": 15,
+      "livid": 1457,
+      "whbn": "Wheel1A_3D"
+    }

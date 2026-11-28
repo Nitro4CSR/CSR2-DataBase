@@ -1,0 +1,128 @@
+{
+      "unid": 8007,
+      "crdb": "Nissan_SKYLINE2000GTRLPClassic_1972",
+      "grsp": [
+        3,
+        2.6,
+        1.8,
+        1.2,
+        0.8
+      ],
+      "fidr": 2.65,
+      "apiid": 2135,
+      "oriid": 2135,
+      "aplzsid": -1,
+      "orlzsid": -1,
+      "apcn": [
+        "Nissan_SKYLINE2000GTRLPClassic_1972_Wheel2A_3D"
+      ],
+      "opcn": "Nissan_SKYLINE2000GTRLPClassic_1972_Wheel2A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 0,
+      "cppi": 603,
+      "ttqm": 10.784,
+      "tthm": 16.054,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2829,
+      "inid": 2135,
+      "caid": 0,
+      "lzsid": -1,
+      "livid": -2147483648,
+      "whbn": "Wheel2A_3D"
+    }
