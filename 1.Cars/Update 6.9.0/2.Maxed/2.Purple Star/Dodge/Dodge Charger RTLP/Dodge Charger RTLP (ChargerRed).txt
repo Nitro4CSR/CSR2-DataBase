@@ -504,9 +504,12 @@
         }
       ],
       "fpin": 3,
+      "fcu": true,
+      "pncu": true,
+      "cncu": true,
       "cppi": 603,
-      "ttqm": 5.182,
-      "tthm": 7.813,
+      "ttqm": 0,
+      "tthm": 0,
       "ctie": "TIER_5",
       "csrc": "Gacha",
       "nupl": {
@@ -517,5 +520,6 @@
       "caid": 0,
       "lzsid": 15,
       "livid": 1457,
-      "whbn": "Wheel1A_3D"
+      "whbn": "Wheel1A_3D",
+      "cmlv": 50
     }

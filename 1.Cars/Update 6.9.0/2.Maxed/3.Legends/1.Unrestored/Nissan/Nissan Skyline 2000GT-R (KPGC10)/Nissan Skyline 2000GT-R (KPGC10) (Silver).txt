@@ -1,23 +1,22 @@
 {
-      "unid": 8004,
-      "crdb": "Chevrolet_CorvetteC2StingrayLPClassic_1965",
+      "unid": 8009,
+      "crdb": "Nissan_SKYLINE2000GTRLPClassic_1972",
       "grsp": [
-        2.44,
-        1.5,
-        1.1,
-        0.75
+        3,
+        2.6,
+        1.8,
+        1.2,
+        0.8
       ],
-      "fidr": 2.33,
-      "apiid": 2130,
-      "oriid": 2130,
-      "apcid": 4,
-      "orcid": 4,
+      "fidr": 2.65,
+      "apiid": 2135,
+      "oriid": 2135,
       "aplzsid": -1,
       "orlzsid": -1,
       "apcn": [
-        "Chevrolet_CorvetteC2StingrayLPClassic_1965_Wheel2A_3D"
+        "Nissan_SKYLINE2000GTRLPClassic_1972_Wheel2A_3D"
       ],
-      "opcn": "Chevrolet_CorvetteC2StingrayLPClassic_1965_Wheel2A_3D",
+      "opcn": "Nissan_SKYLINE2000GTRLPClassic_1972_Wheel2A_3D",
       "upst": [
         {
           "lvlo": 6,
@@ -505,16 +504,16 @@
       ],
       "fpin": 0,
       "cppi": 603,
-      "ttqm": 5.829,
-      "tthm": 8.806,
+      "ttqm": 0,
+      "tthm": 0,
       "ctie": "TIER_5",
       "csrc": "Gacha",
       "nupl": {
         "cpf": false
       },
-      "paid": 2820,
-      "inid": 2130,
-      "caid": 4,
+      "paid": 2829,
+      "inid": 2135,
+      "caid": 0,
       "lzsid": -1,
       "livid": -2147483648,
       "whbn": "Wheel2A_3D"
