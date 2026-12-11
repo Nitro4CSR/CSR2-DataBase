@@ -1,0 +1,130 @@
+{
+      "unid": 8089,
+      "crdb": "Ford_HotWheelsMustangGT_2005",
+      "grsp": [
+        3.139,
+        2.104,
+        1.526,
+        1.167,
+        0.875
+      ],
+      "fidr": 2.55,
+      "apiid": 1163,
+      "oriid": 1163,
+      "apcid": 4,
+      "orcid": 4,
+      "aplzsid": -1,
+      "orlzsid": -1,
+      "apcn": [
+        "Ford_HotWheelsMustangGT_2005_Wheel1A_3D"
+      ],
+      "opcn": "Ford_HotWheelsMustangGT_2005_Wheel1A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 3,
+      "cppi": 603,
+      "ttqm": 10.35,
+      "tthm": 16.063,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2433,
+      "inid": 1163,
+      "caid": 4,
+      "lzsid": -1,
+      "livid": -2147483648,
+      "whbn": "Wheel1A_3D"
+    }

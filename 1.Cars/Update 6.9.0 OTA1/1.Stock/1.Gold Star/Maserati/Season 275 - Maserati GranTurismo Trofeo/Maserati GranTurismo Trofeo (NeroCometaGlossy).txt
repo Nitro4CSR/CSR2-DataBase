@@ -1,0 +1,133 @@
+{
+      "unid": 8030,
+      "crdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023",
+      "grsp": [
+        3.21,
+        2.05,
+        1.44,
+        1.11,
+        0.9,
+        0.76
+      ],
+      "fidr": 2.33,
+      "appi": 26,
+      "orpi": 26,
+      "apiid": 713,
+      "oriid": 713,
+      "apcid": 386,
+      "orcid": 386,
+      "aplzsid": -1,
+      "orlzsid": -1,
+      "apcn": [
+        "Maserati_GranTurismoTrofeoRewardRecycled_2023_Wheel2B_3D"
+      ],
+      "opcn": "Maserati_GranTurismoTrofeoRewardRecycled_2023_Wheel2B_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 2,
+      "cppi": 603,
+      "ttqm": 10.244,
+      "tthm": 16.056,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2935,
+      "inid": 713,
+      "caid": 386,
+      "lzsid": -1,
+      "livid": -2147483648,
+      "whbn": "Wheel2B_3D"
+    }

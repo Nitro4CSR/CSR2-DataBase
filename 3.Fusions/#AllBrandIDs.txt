@@ -33,6 +33,7 @@ id_ginetta
 id_gtamotor
 id_hennessey
 id_honda
+id_hotwheels
 id_hyundai
 id_hyperion
 id_indycar

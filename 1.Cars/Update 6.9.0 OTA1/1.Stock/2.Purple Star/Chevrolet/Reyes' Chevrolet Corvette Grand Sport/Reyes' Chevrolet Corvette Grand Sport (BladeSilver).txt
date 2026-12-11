@@ -1,0 +1,129 @@
+{
+      "unid": 8083,
+      "crdb": "Chevrolet_CorvetteGrandSportF5_1966",
+      "grsp": [
+        3.06,
+        1.62,
+        1,
+        0.7
+      ],
+      "fidr": 3.14,
+      "apiid": 252,
+      "oriid": 252,
+      "apcid": 20,
+      "orcid": 20,
+      "aplzsid": -1,
+      "orlzsid": -1,
+      "apcn": [
+        "Chevrolet_CorvetteGrandSportF5_1966_Wheel1A_3D"
+      ],
+      "opcn": "Chevrolet_CorvetteGrandSportF5_1966_Wheel1A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 3,
+      "cppi": 603,
+      "ttqm": 10.26,
+      "tthm": 16.059,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2902,
+      "inid": 252,
+      "caid": 20,
+      "lzsid": -1,
+      "livid": -2147483648,
+      "whbn": "Wheel1A_3D"
+    }

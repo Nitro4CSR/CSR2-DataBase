@@ -1,0 +1,133 @@
+{
+      "unid": 8074,
+      "crdb": "Audi_RS5TouringRewardRecycled_2026",
+      "grsp": [
+        5,
+        3.2,
+        2.143,
+        1.72,
+        1.313,
+        1,
+        0.823,
+        0.64
+      ],
+      "fidr": 3.77,
+      "appi": 5,
+      "orpi": 5,
+      "apiid": 2204,
+      "oriid": 2204,
+      "aplzsid": 0,
+      "orlzsid": 0,
+      "apcn": [
+        "Audi_RS5TouringRewardRecycled_2026_Wheel1C_3D"
+      ],
+      "opcn": "Audi_RS5TouringRewardRecycled_2026_Wheel1C_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 2,
+      "cppi": 500,
+      "ttqm": 11.522,
+      "tthm": 18.241,
+      "ctie": "TIER_4",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2959,
+      "inid": 2204,
+      "caid": 0,
+      "lzsid": 0,
+      "livid": -2147483648,
+      "whbn": "Wheel1C_3D"
+    }

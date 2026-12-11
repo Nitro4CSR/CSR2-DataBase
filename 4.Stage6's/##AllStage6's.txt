@@ -23653,5 +23653,460 @@
       "esut": "TRANSMISSION",
       "esdb": "Nissan_SKYLINE2000GTRLPClassic_1972"
     },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Chevrolet_WeaverCustoms3100_1956"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Lamborghini_GallardoSuperleggera_2011"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Maserati_GranTurismoTrofeoRewardRecycled_2023"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Audi_RS5TouringRewardRecycled_2026"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Chevrolet_CorvetteGrandSportF5_1966"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Chevrolet_HotWheelsElCamino_1971"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Dodge_ChargerSuperBee_2027"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Ford_HotWheelsMustangGT_2005"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "HotWheels_BoneShaker_2011"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "HotWheels_DeoraII_2003"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "HotWheels_TwinMill_2001"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Porsche_911FlachbauRS_2026"
+    },
+    3,
+    {
+      "esut": "ENGINE",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
+    3,
+    {
+      "esut": "TURBO",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
+    3,
+    {
+      "esut": "INTAKE",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
+    3,
+    {
+      "esut": "NITROUS",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
+    3,
+    {
+      "esut": "BODY",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
+    3,
+    {
+      "esut": "TYRES",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
+    3,
+    {
+      "esut": "TRANSMISSION",
+      "esdb": "Porsche_911GT3SCRewardRecycled_2027"
+    },
     3
   ]

@@ -1,0 +1,134 @@
+{
+      "unid": 8065,
+      "crdb": "Nilu27_NILUSUMAC_2025",
+      "grsp": [
+        3.91,
+        2.8,
+        1.755,
+        1.27,
+        0.94,
+        0.7,
+        0.51
+      ],
+      "fidr": 3.27,
+      "apiid": 1773,
+      "oriid": 1773,
+      "apcid": 321,
+      "orcid": 321,
+      "aplid": 1460,
+      "orlid": 1460,
+      "aplzsid": 9,
+      "orlzsid": 9,
+      "apcn": [
+        "Nilu27_NILUSUMAC_2025_Wheel1A_3D"
+      ],
+      "opcn": "Nilu27_NILUSUMAC_2025_Wheel1A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 3,
+      "cppi": 603,
+      "ttqm": 10.17,
+      "tthm": 16.072,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 2944,
+      "inid": 1773,
+      "caid": 321,
+      "lzsid": 9,
+      "livid": 1460,
+      "whbn": "Wheel1A_3D"
+    }

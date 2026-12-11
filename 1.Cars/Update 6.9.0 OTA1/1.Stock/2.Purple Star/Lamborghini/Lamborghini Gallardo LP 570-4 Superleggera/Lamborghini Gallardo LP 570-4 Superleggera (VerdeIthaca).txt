@@ -1,0 +1,133 @@
+{
+      "unid": 8003,
+      "crdb": "Lamborghini_GallardoSuperleggera_2011",
+      "grsp": [
+        3.794,
+        2.324,
+        1.624,
+        1.271,
+        1,
+        0.794
+      ],
+      "fidr": 2.44,
+      "apiid": 1595,
+      "oriid": 1595,
+      "apcid": 271,
+      "orcid": 271,
+      "aplid": 1461,
+      "orlid": 1461,
+      "aplzsid": 9,
+      "orlzsid": 9,
+      "apcn": [
+        "Lamborghini_GallardoSuperleggera_2011_Wheel1A_3D"
+      ],
+      "opcn": "Lamborghini_GallardoSuperleggera_2011_Wheel1A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 3,
+      "cppi": 603,
+      "ttqm": 10.418,
+      "tthm": 16.052,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 337,
+      "inid": 1595,
+      "caid": 271,
+      "lzsid": 9,
+      "livid": 1461,
+      "whbn": "Wheel1A_3D"
+    }

@@ -1,0 +1,134 @@
+{
+      "unid": 8135,
+      "crdb": "Porsche_911FlachbauRS_2026",
+      "grsp": [
+        3.91,
+        2.28,
+        1.57,
+        1.18,
+        0.94,
+        0.78,
+        0.67
+      ],
+      "fidr": 3.09,
+      "apiid": 2197,
+      "oriid": 2197,
+      "apcid": 253,
+      "orcid": 253,
+      "aplid": 1472,
+      "orlid": 1472,
+      "aplzsid": 9,
+      "orlzsid": 9,
+      "apcn": [
+        "Porsche_911FlachbauRS_2026_Wheel1A_3D"
+      ],
+      "opcn": "Porsche_911FlachbauRS_2026_Wheel1A_3D",
+      "upst": [
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        },
+        {
+          "lvls": [
+            {
+              "ulpf": true
+            },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {}
+          ]
+        }
+      ],
+      "fpin": 3,
+      "cppi": 603,
+      "ttqm": 10.306,
+      "tthm": 16.046,
+      "ctie": "TIER_5",
+      "csrc": "Gacha",
+      "nupl": {
+        "cpf": false
+      },
+      "paid": 682,
+      "inid": 2197,
+      "caid": 253,
+      "lzsid": 9,
+      "livid": 1472,
+      "whbn": "Wheel1A_3D"
+    }

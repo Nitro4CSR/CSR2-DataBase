@@ -153,6 +153,8 @@ TIER_4,Audi_LBR8V10PlusCoupeElite_2014,T4_5_98_29_40_29.txt,35,3009000,true
 TIER_4,Audi_LBR8V10PlusCoupeRewardRecycled_2014,T4_5_91_36_32_23.txt,35,3009000,true
 TIER_4,Audi_LBR8V10PlusCoupeReward_2014,T4_5_98_29_40_29.txt,35,3009000,true
 TIER_4,Audi_R8V10PlusCoupe_2014,T4_3_78_34_25_19.txt,35,2024600,true
+TIER_4,Audi_RS5TouringRewardRecycled_2026,T4_5_91_36_32_23.txt,35,3009000,true
+TIER_4,Audi_RS5TouringReward_2026,T4_5_98_29_40_29.txt,35,3009000,true
 TIER_4,Audi_RS6AvantGTRewardRecycled_2024,T4_5_91_36_32_23.txt,35,3009000,true
 TIER_4,Audi_RS6AvantGTReward_2024,T4_5_98_29_40_29.txt,35,3009000,true
 TIER_4,Audi_RS6AvantRewardRecycled_2020,T4_5_91_36_32_23.txt,35,3009000,true
@@ -549,6 +551,7 @@ TIER_5,Chevrolet_CorvetteC8ZR1RewardRecycled_2024,T5_5_128_44_43_41.txt,35,59790
 TIER_5,Chevrolet_CorvetteC8ZR1Reward_2024,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_CorvetteC8ZR1SS_2024,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_CorvetteC8ZR1_2024,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Chevrolet_CorvetteGrandSportF5_1966,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_CorvetteStingrayTNR_2020,T5_5_150_39_57_54.txt,35,5979000,true
 TIER_5,Chevrolet_CorvetteZ06C8CRewardRecycled_2023,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Chevrolet_CorvetteZ06C8CReward_2023,T5_5_135_36_50_49.txt,35,5979000,true
@@ -568,6 +571,7 @@ TIER_5,Chevrolet_GreeningCamaroIROCZ_1985,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_HSCustomsCamaroRewardRecycled_2016,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Chevrolet_HSCustomsCamaroReward_2016,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_HSCustomsChevelle_1968,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Chevrolet_HotWheelsElCamino_1971,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_KellySonBelAir_1957,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_LBCamaroIROCZRewardRecycled_1987,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Chevrolet_LBCamaroIROCZReward_1987,T5_5_135_36_50_49.txt,35,5979000,true
@@ -597,6 +601,7 @@ TIER_5,Chevrolet_SickSecondsCamaroSS_1969,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_TimmBuiltElCamino_1978,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_WeaverCamaro_1969,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_WeaverCustoms3100_1949,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Chevrolet_WeaverCustoms3100_1956,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_WolfeKustomsBelAir_1957,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Chevrolet_ZwygartNova_1967,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Czinger_21CBlackbird_2024,T5_5_135_36_50_49.txt,35,5979000,true
@@ -633,6 +638,7 @@ TIER_5,Dodge_ChargerRTLP_1969,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Dodge_ChargerRedeyeSplatter_2023,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Dodge_ChargerSixpackRewardRecycled_2025,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Dodge_ChargerSixpackReward_2025,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Dodge_ChargerSuperBee_2027,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Dodge_ChargerTantrumF9_1970,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Dodge_DemonChargerF9_2018,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Dodge_HPE1200DemonGold_2018,T5_5_128_44_43_41.txt,35,5979000,true
@@ -747,6 +753,7 @@ TIER_5,Ford_GTMk4_2024,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Ford_GTRewardRecycled66_2017,T5_4_128_44_43_41.txt,35,5979000,true
 TIER_5,Ford_GTRewardRecycled_2017,T5_4_128_44_43_41.txt,35,5979000,true
 TIER_5,Ford_GTReward_2017,T5_4_135_36_50_49.txt,35,5979000,true
+TIER_5,Ford_HotWheelsMustangGT_2005,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Ford_MustangCobraJetVIP_2019,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Ford_MustangCobraJet_2019,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Ford_MustangDarkHorseSCRewardRecycled_2025,T5_5_128_44_43_41.txt,35,5979000,true
@@ -813,6 +820,9 @@ TIER_5,Honda_S2000F2_2001,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Honda_S2000TNR_2001,T5_5_150_39_57_54.txt,35,5979000,true
 TIER_5,Honda_VarisS2000RewardRecycled_2005,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Honda_VarisS2000Reward_2005,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,HotWheels_BoneShaker_2011,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,HotWheels_DeoraII_2003,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,HotWheels_TwinMill_2001,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Hyperion_XP1_2023,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Hyundai_IONIQ5NNPX1RewardRecycled_2024,T4_5_91_36_32_23.txt,35,5979000,true
 TIER_5,Hyundai_IONIQ5NNPX1Reward_2024,T4_5_98_29_40_29.txt,35,5979000,true
@@ -880,9 +890,12 @@ TIER_5,Lamborghini_DiabloSV_1997,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_EssenzaSCV12Monterey_2021,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_EssenzaSCV12Nero_2021,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_EssenzaSCV12_2021,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Lamborghini_FenomenoRRewardRecycled_2027,T5_5_128_44_43_41.txt,35,5979000,true
+TIER_5,Lamborghini_FenomenoRReward_2027,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_Fenomeno_2026,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_FewOffAdPersonam_2020,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_FewOff_2020,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Lamborghini_GallardoSuperleggera_2011,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lamborghini_HuracanEVOTNR_2021,T5_5_150_39_57_54.txt,35,5979000,true
 TIER_5,Lamborghini_HuracanEvoRewardRecycled_2019,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Lamborghini_HuracanEvoReward_2019,T5_5_135_36_50_49.txt,35,5979000,true
@@ -952,6 +965,8 @@ TIER_5,Lotus_EvijaRewardRecycled_2020,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Lotus_EvijaReward_2020,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Lotus_Evija_2020,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Maserati_7DesignMC20VIP_2021,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Maserati_GranTurismoTrofeoRewardRecycled_2023,T5_5_128_44_43_41.txt,35,5979000,true
+TIER_5,Maserati_GranTurismoTrofeoReward_2023,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Maserati_MC12BC_2004,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Maserati_MC12CarbonBlue_2004,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Maserati_MC12_2004,T5_5_135_36_50_49.txt,35,5979000,true
@@ -1045,6 +1060,7 @@ TIER_5,MercedesAMG_S63CoupeReward_2020,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,MercedesBenz_CLKGTR_1999,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,MercedesBenz_SL65AMGBlackSeries_2009,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Mitsubishi_EclipseSpyderF2_2003,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Nilu27_NILUSUMAC_2025,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Nilu27_NILU_2025,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Nissan_240SXRocketBunnyBossRewardRecycled_1995,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Nissan_240SXRocketBunnyBossReward_1995,T5_5_135_36_50_49.txt,35,5979000,true
@@ -1141,6 +1157,7 @@ TIER_5,Porsche_718SpyderRSReward_2024,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Porsche_911CarreraRS27LPClassic_1973,T5_5_150_39_57_54.txt,35,5979000,true
 TIER_5,Porsche_911DakarRewardRecycled_2023,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Porsche_911DakarReward_2023,T5_5_135_36_50_49.txt,35,5979000,true
+TIER_5,Porsche_911FlachbauRS_2026,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Porsche_911GT1StraBenversion_1996,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Porsche_911GT2RSClubSportSalzburg_2019,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Porsche_911GT2RSClubSport_2019,T5_5_135_36_50_49.txt,35,5979000,true
@@ -1160,6 +1177,8 @@ TIER_5,Porsche_911GT3RSRewardRecycled_2018,T5_4_128_44_43_41.txt,35,5979000,true
 TIER_5,Porsche_911GT3RSReward_2018,T5_4_135_36_50_49.txt,35,5979000,true
 TIER_5,Porsche_911GT3RewardRecycled_2018,T5_4_128_44_43_41.txt,35,5979000,true
 TIER_5,Porsche_911GT3Reward_2018,T5_4_135_36_50_49.txt,35,5979000,true
+TIER_5,Porsche_911GT3SCRewardRecycled_2027,T5_5_128_44_43_41.txt,35,5979000,true
+TIER_5,Porsche_911GT3SCReward_2027,T5_5_135_36_50_49.txt,35,5979000,true
 TIER_5,Porsche_911GT3TouringRewardRecycled_2022,T5_5_128_44_43_41.txt,35,5979000,true
 TIER_5,Porsche_911GT3TouringReward_2022,T5_4_135_36_50_49.txt,35,5979000,true
 TIER_5,Porsche_911GT3_2022,T5_5_135_36_50_49.txt,35,5979000,true
