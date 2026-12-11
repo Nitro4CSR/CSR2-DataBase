@@ -112,27 +112,9 @@
         }
       ],
       "fpin": 0,
-      "rpst": [
-        {
-          "rvlo": 1,
-          "rvlf": 1
-        },
-        {
-          "rvlo": 1,
-          "rvlf": 1
-        },
-        {
-          "rvlo": 2,
-          "rvlf": 2
-        },
-        {
-          "rvlo": 1,
-          "rvlf": 1
-        }
-      ],
       "cppi": 603,
-      "ttqm": 0,
-      "tthm": 0,
+      "ttqm": 10.613,
+      "tthm": 16.052,
       "ctie": "TIER_5",
       "csrc": "Gacha",
       "nupl": {

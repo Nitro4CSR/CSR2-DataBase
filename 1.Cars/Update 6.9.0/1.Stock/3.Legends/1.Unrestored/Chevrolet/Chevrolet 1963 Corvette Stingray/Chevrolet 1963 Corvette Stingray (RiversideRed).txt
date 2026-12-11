@@ -113,8 +113,8 @@
       ],
       "fpin": 0,
       "cppi": 603,
-      "ttqm": 0,
-      "tthm": 0,
+      "ttqm": 10.613,
+      "tthm": 16.052,
       "ctie": "TIER_5",
       "csrc": "Gacha",
       "nupl": {
